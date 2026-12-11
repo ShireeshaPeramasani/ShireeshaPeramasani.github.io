@@ -1,21 +1,27 @@
 # Interactive QA Portfolio
 
-A GitHub Pages-ready, static HTML/CSS/JavaScript portfolio.
+I'm Shireesha Peramasani, a QA Automation Engineer and SDET with
+5+ years of combined experience in manual and automated software testing,
+application support, and data validation.
 
-## Deploy
-1. Unzip.
-2. Upload `index.html`, `styles.css`, `script.js`, and the `assets/` directory to the root of your `shireeshaperamasani.github.io` repository.
-3. Commit to your GitHub Pages publishing branch.
-4. Open https://shireeshaperamasani.github.io/ and hard refresh.
+[View the portfolio](https://shireeshaperamasani.github.io/)
 
-## Features
-- Responsive dark/light mode, smooth scroll, animated terminal-style hero, scroll reveals, interactive career timeline
+## Portfolio features
+
+- QA experience in healthcare payer applications and workforce management
 - Filterable skills and expandable job descriptions
-- Interactive banking validation demo and example QA test cases
-- Working PDF resume download (bundled under assets/)
-- Reduced-motion support and keyboard-friendly controls
+- Interactive transfer validation lab and sample QA test cases
+- Light and dark themes
+- Downloadable resume
 
-## Notes
-- The QA lab and test cases are educational demonstrations, not a live bank or employer project.
-- Review resume and experience claims for accuracy before publishing.
-- No API keys or backend required.
+## Run locally
+
+Open `index.html` in a browser. The site uses HTML, CSS, and JavaScript
+and requires no build step.
+
+## Update GitHub Pages
+
+Commit changes to the branch configured in **Settings → Pages**.
+Keep `index.html`, `styles.css`, `script.js`, and
+`Shireesha_Peramasani_Resume.pdf` in the publishing folder.
+The profile photo is at `images/MyImagefile.PNG`.
